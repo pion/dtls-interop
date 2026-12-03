@@ -29,7 +29,7 @@ runs:
       uses: cachix/install-nix-action@v31
 
     - name: Configure the Devenv binary cache
-      uses: cachix/cachix-action@v17
+      uses: cachix/cachix-action@v18
       with:
         name: devenv
 
